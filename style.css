@@ -1,0 +1,160 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f1f5f9;
+    color: #1f2933;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #1e40af;
+    color: white;
+    padding: 30px;
+}
+
+
+.profile-img {
+    width: 160px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #bfdbfe;
+}
+
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 8px;
+    font-size: 16px;
+    color: #dbeafe;
+}
+
+/* ===== Sections ===== */
+section {
+    background-color: white;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    color: #1e40af;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #bfdbfe;
+    padding-bottom: 5px;
+}
+
+/* ===== Cards (Projects & Certificates) ===== */
+.card {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: #f8fafc;
+}
+
+/* Project & Certificate Images */
+.project-img,
+.card img {
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+/* ===== Links ===== */
+a {
+    color: #1e40af;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+section p {
+    margin: 8px 0;
+}
+
+
+footer {
+    background-color: #1e40af;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-img {
+        width: 140px;
+        height: 180px;
+    }
+}
+.projects-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.projects-container .card {
+    flex: 1;
+    min-width: 280px;
+}
+
+.certificate-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 14px;
+}
+
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contact-form button {
+    background-color: #1e40af;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #1d4ed8;
+}
